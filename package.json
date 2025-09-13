@@ -1,0 +1,36 @@
+{
+  "name": "my-first-token",
+  "version": "0.12.18",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test test/MyFirstToken.test.ts",
+    "test:solidity": "forge test",
+    "deploy:local": "npx hardhat run scripts/deploy-myfirsttoken.ts",
+    "deploy:zilliqaTestnet": "HARDHAT_NETWORK=zilliqaTestnet npx hardhat run scripts/deploy-myfirsttoken.ts --network zilliqaTestnet",
+    "interact:local": "npx hardhat run scripts/interact.ts",
+    "interact:zilliqaTestnet": "HARDHAT_NETWORK=zilliqaTestnet npx hardhat run scripts/interact.ts --network zilliqaTestnet",
+    "transfer:local": "npx hardhat run scripts/transfer-tokens.ts",
+    "transfer:testnet": "HARDHAT_NETWORK=zilliqaTestnet npx hardhat run scripts/transfer-tokens.ts --network zilliqaTestnet",
+    "stats:local": "npx hardhat run scripts/token-stats.ts",
+    "stats:testnet": "HARDHAT_NETWORK=zilliqaTestnet npx hardhat run scripts/token-stats.ts --network zilliqaTestnet"
+  },
+  "keywords": [],
+  "author": "Gary Smallacombe <gary.smallacombe@gmail.com> (https://plunderswap.com/)",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ignition": "^3.0.3",
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.0",
+    "@nomicfoundation/hardhat-verify": "^3.0.2",
+    "@types/node": "^22.18.3",
+    "dotenv": "^17.2.2",
+    "forge-std": "github:foundry-rs/forge-std#v1.9.4",
+    "hardhat": "^3.0.6",
+    "typescript": "~5.8.0",
+    "viem": "^2.37.5"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.4.0"
+  }
+}
